@@ -4,9 +4,31 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Zavios Resto Café — Unforgettable Dining Experiences",
+  title: {
+    default: "Zavios Resto Café | Good Food. Great Coffee. Brighter Moods.",
+    template: "%s | Zavios Resto Café",
+  },
   description:
-    "A modern resto café where great food, artisan coffee, and warm company come together.",
+    "ZAVIOS Resto Café in Kasaragod, Kerala — blending retro charm with a modern café experience. Enjoy authentic flavours, artisan coffee, and warm hospitality.",
+  keywords: [
+    "Zavios Resto Café",
+    "Zavios",
+    "Resto Café Kasaragod",
+    "Café in Kasaragod",
+    "Artisan Coffee",
+    "Modern Dining Kerala",
+  ],
+  icons: {
+    icon: "/images/zavios-logo-clean.png",
+    apple: "/images/zavios-logo-clean.png",
+  },
+  openGraph: {
+    title: "Zavios Resto Café | Good Food. Great Coffee. Brighter Moods.",
+    description:
+      "ZAVIOS Resto Café in Kasaragod, Kerala — blending retro charm with a modern café experience. Enjoy authentic flavours, artisan coffee, and warm hospitality.",
+    siteName: "Zavios Resto Café",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
