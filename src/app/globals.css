@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+:root {
+  --zavios-cream: #ffffff;
+  --zavios-cream-deep: #f8f6f2;
+  --zavios-green: #083a23;
+  --zavios-green-dark: #052717;
+  --zavios-gold: #f7c346;
+  --zavios-gold-hover: #ebb32d;
+  --zavios-ink: #3b3831;
+  --zavios-muted: #6e675c;
+}
+
+@theme inline {
+  --color-cream: var(--zavios-cream);
+  --color-cream-deep: var(--zavios-cream-deep);
+  --color-forest: var(--zavios-green);
+  --color-forest-dark: var(--zavios-green-dark);
+  --color-gold: var(--zavios-gold);
+  --color-gold-hover: var(--zavios-gold-hover);
+  --color-ink: var(--zavios-ink);
+  --color-muted: var(--zavios-muted);
+  --font-serif: "Bodoni Moda", "Saol Display", "Cormorant Garamond", Didot, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+.font-saol,
+.Heading-title,
+.saol-heading {
+  letter-spacing: 0.05em;
+  font-weight: 400;
+  line-height: 1.02;
+  text-transform: uppercase;
+  font-family: "Bodoni Moda", "Saol Display", "Cormorant Garamond", Didot, serif !important;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--zavios-cream);
+  color: var(--zavios-ink);
+  font-family: var(--font-sans);
+  font-weight: 300;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3 {
+  letter-spacing: 0.05em;
+  font-weight: 400;
+  line-height: 1.04;
+  text-transform: uppercase;
+  font-family: "Bodoni Moda", "Saol Display", "Cormorant Garamond", Didot, serif;
+}
